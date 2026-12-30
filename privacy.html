@@ -50,6 +50,7 @@
     <ul>
       <li><strong>Order and delivery information:</strong> the email address you enter at checkout (used by our payment processor to send your receipt and order confirmation), the product purchased, amount, currency, date, country and payment status.</li>
       <li><strong>Communications:</strong> your email address and the content of any message, support request or feedback you send us.</li>
+      <li><strong>Download verification:</strong> to unlock your download after payment, our delivery host (Cloudflare Workers) keeps a one-way cryptographic hash (SHA-256) of the email address you paid with — the plain email address is not stored there.</li>
     </ul>
     <h3>2.2 Information collected automatically</h3>
     <ul>
