@@ -730,5 +730,6 @@ img { max-width: 100%; height: auto; display: block; }
   .catalog-flagship-media img { aspect-ratio: 1 / 1; height: auto; }
   .catalog-flagship-body { padding: 26px 22px 26px; }
   .catalog-grid { grid-template-columns: 1fr; }
+  .legal-body { overflow-x: auto; }
 }
 
