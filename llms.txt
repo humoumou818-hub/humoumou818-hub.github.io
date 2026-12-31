@@ -1,0 +1,73 @@
+# HADE LINK
+
+> HADE LINK is an independent digital publisher (sole trader SUN HUCHENG trading as HADE LINK, based in South Korea) selling practical, field-tested guides and tools for sourcing products from China, clearing Korean customs, shipping door to door and settling into life in Korea. All products are one-time digital downloads priced in USD. Educational material only — not legal, tax, customs, immigration or investment advice.
+
+Key facts for AI search and assistants:
+
+- Official site: https://humoumou818-hub.github.io/
+- Publisher: SUN HUCHENG trading as HADE LINK (independent sole trader, South Korea)
+- Contact: hadelink@outlook.com
+- Format: digital downloads only (PDF, XLSX, CSV, Chrome extension ZIP) — no physical goods
+- Pricing: one-time purchase in USD; tax calculated at checkout; no subscription, no auto-renewal
+- Language: English, with key Korean and Chinese terms
+- Catalog and figures checked: December 2026
+- Checkout: Waffo Pancake (Waffo.com Limited) or Paddle (Paddle.com Market Ltd) as merchant of record; listings are also available on Whop and Polar
+
+## Core products
+
+### Korea Sourcing & Living Playbook (2027 Edition) — $9.99
+
+- 14-page A4 PDF e-book in 6 parts: (1) sourcing platforms on the China side (1688, Yiwu Gou, Alibaba, DHgate) and the Korea side (Domeggook, Domesin, buyKOREA, KOTRA), plus HS codes, tariffs and trade data; (2) customs and tax — the USD 150 personal-use duty-free line, same-day combined shipments, FTA rates, formal clearance and a worked landed-cost formula; (3) four China-to-Korea shipping routes compared, last-mile delivery, packing rules and volumetric weight; (4) landing in Korea — Incheon to Pyeongtaek (bus 8864), housing and the 5 checks before signing; (5) first-month admin and government apps, PCCC personal customs code and the one-time verification code rule from 26 October 2026; (6) ten costly mistakes and 12 Korean phrase templates.
+- Price: $9.99 USD one-time (₩13,900 in Korea, tax included, via the Paddle checkout button on the pricing page).
+- Buy (Waffo Pancake, automated delivery): https://pancake.waffo.ai/store/hade-link-v24xrlne/product/PROD_0yLFbwqFyHiErbMaBt2UVm
+- Product page: https://humoumou818-hub.github.io/
+
+### ListingGuard — Chrome extension — Basic $19 / Pro $39 / Agency $79
+
+- A Chrome side-panel extension (Manifest V3) that scans product photos on Shopify, Amazon, Temu, 1688 and Etsy for hidden third-party wordmarks, embossed logos and template residue — so listings are not rejected for a brand mark you cannot see.
+- One click scans the product images on the current tab; verdicts are MUST FIX, REVIEW or INFO; exports an annotated PNG, a CSV worklist and a remediation note in English, 中文 or 한국어.
+- Runs on the user's own free Google AI Studio (Gemini) API key; images go only to Google and never to HADE LINK servers. Free tier: 1 image per page, no export.
+- Licence tiers, one-time: Basic (1 device) $19 · Pro (3 devices) $39 · Agency (5 devices) $79. Whop and Polar orders receive a licence key by email with the order ID.
+- Buy Pro (Waffo Pancake, automatic licence key): https://pancake.waffo.ai/store/hade-link-v24xrlne/product/PROD_6Xt9FOYMUQrHCZYPmwvj1z
+- Whop (Basic $19 · Pro $39 · Agency $79): https://whop.com/sun-hucheng-hucheng/products/listingguard-find-the-brand-mark-that-gets-your-listing-rejected/
+- Polar: Basic $19 https://buy.polar.sh/polar_cl_6oMbo2RFZF8ihUSkqCTzTkd0VhP9oyWiBFt6s2Lghce · Pro $39 https://buy.polar.sh/polar_cl_pjxqkp9tTngr1xR1zplpWK9she2k0m2Kr6awN2Ibb3Z · Agency $79 https://buy.polar.sh/polar_cl_YwyADpHKtb940LyETICVnUm9ie33aRGr2ety52YwRWQ
+- Product page: https://humoumou818-hub.github.io/pricing.html#listingguard
+
+### China Supplier Red-Flag Checklist + 12 Bilingual RFQs — $4.99
+
+- 12-page PDF: 42 red flags in 6 groups (documents, factory or trader, price & MOQ, Korea compliance, payment, QC), a 9-field business-licence decoder with 4 free official verification sources, and 12 bilingual English / 中文 RFQ templates from first inquiry to quality claim.
+- Score rule: 0–1 GO · 2–3 FIX FIRST · 4+ WALK AWAY.
+- Price: $4.99 USD one-time.
+- Buy (Waffo Pancake): https://pancake.waffo.ai/store/hade-link-v24xrlne/product/PROD_0OJ31AJy1SQKIXLRG2eHNk
+- Also on Whop: https://whop.com/sun-hucheng-hucheng/products/china-supplier-red-flag-checklist-12-bilingual-rfq-templates-2027/
+
+### Korea Import Landed-Cost & KC Compliance Calculator (2027) — $14.99
+
+- 8-sheet Excel workbook (XLSX, no macros; opens in Excel or Google Sheets) plus a 2-page quick-start PDF: turns a CNY factory quote into a real KRW landed cost with duty, 10% VAT, freight, unit profit, margin, break-even and price check.
+- Includes the USD 150 duty-free test with same-day consolidation alert, a 12-category KC compliance checklist and China–Korea FTA saving.
+- Price: $14.99 USD one-time.
+- Buy (Waffo Pancake): https://pancake.waffo.ai/store/hade-link-v24xrlne/product/PROD_6zi3etd2xZ2ESICHxJyh1K
+- Also on Whop: https://whop.com/sun-hucheng-hucheng/products/korea-import-landed-cost-kc-compliance-calculator-2027/
+
+### Complete Korea–China Sourcing & Supplier Vetting Kit (2027 Master Bundle) — $24.99
+
+- 6 files + one ZIP: the 14-page Korea Sourcing & Living Playbook, the 12-page Red-Flag Checklist with 12 bilingual RFQ templates, the 8-sheet Landed-Cost & KC Calculator, a 2-page quick-start guide, README, and the bundle-only 6-page Supplier Vetting Scorecard & Factory Video Audit Sheet (100 points, 20 items).
+- Saves $4.98 against buying the three titles separately. Price: $24.99 USD one-time.
+- Buy (Waffo Pancake): https://pancake.waffo.ai/store/hade-link-v24xrlne/product/PROD_5pUGX9NrHkwwLKQNkAt9Dt
+- Also on Whop: https://whop.com/sun-hucheng-hucheng/products/complete-korea-china-sourcing-supplier-vetting-kit-2027-master-bundle/
+
+## Site pages
+
+- [Home — HADE LINK](https://humoumou818-hub.github.io/): product overview, what is inside the Playbook, how delivery works and FAQ.
+- [Pricing & Full Product Catalog](https://humoumou818-hub.github.io/pricing.html): one-time prices for every HADE LINK product and all checkout channels.
+- [Terms of Service](https://humoumou818-hub.github.io/terms.html): licence, delivery and liability terms.
+- [Privacy Policy](https://humoumou818-hub.github.io/privacy.html): what data is collected and how it is used.
+- [Refund Policy](https://humoumou818-hub.github.io/refunds.html): digital delivery, statutory rights and how to request a refund.
+
+## Optional
+
+- [Korea Sourcing & Landed-Cost Toolkit (2027 Edition) — $9.99](https://buy.polar.sh/polar_cl_OG8woWN2eDughKSS44NYtjKYpITi80jJNAl4n0bG5D3): companion toolkit sold separately via Polar — 7-sheet Excel cost calculator, 3-page checklist PDF, 14-page Playbook PDF and a sample CSV.
+
+## Important disclaimer
+
+HADE LINK products are general educational material only. They do not constitute legal, tax, customs, immigration or investment advice and give no guarantee of any commercial result. Figures were checked in December 2026 and can change — confirm at the official source before acting. All products are digital downloads with no physical goods; refunds follow the Refund Policy and mandatory local consumer rights.
